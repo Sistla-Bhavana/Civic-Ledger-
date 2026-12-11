@@ -1,0 +1,6 @@
+{
+  "name": "CivicLedger",
+  "description": "AI-assisted supplier invoice extraction and verification workbench for city council accounts payable clerks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
